@@ -1,0 +1,6 @@
+dataset/
+dataset_sentinel2/
+raw_export/
+test_export/
+*.zip
+__pycache__/
